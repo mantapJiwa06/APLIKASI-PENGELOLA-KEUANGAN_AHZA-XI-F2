@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "jenis": "Pemasukan",
+    "jumlah": 10000.0,
+    "kategori": "Penjualan",
+    "deskripsi": "Ini pemasukan tabungan",
+    "tanggal": "2026-02-09"
+  }
+]
